@@ -1,0 +1,2 @@
+Document 11: Cancellation Policy (X-011)
+Orders can be cancelled within 30 minutes of placement. Once an order status is "Shipped" or "Out for Delivery," it cannot be cancelled; the customer must initiate a return instead.

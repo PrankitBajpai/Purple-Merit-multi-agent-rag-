@@ -1,0 +1,2 @@
+Document 7: Promotions and Coupons (C-007)
+Promotional codes are one-time use. If an order using a coupon is returned, the coupon value is not refunded or reinstated. Coupons cannot be applied retroactively to orders already placed.

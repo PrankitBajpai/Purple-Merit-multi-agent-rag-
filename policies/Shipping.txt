@@ -1,0 +1,5 @@
+Document 6: Shipping & Late Delivery (S-006)
+A delivery is considered "Late" if it arrives more than 48 hours after the estimated delivery date provided at checkout.
+•	48 hours late: $5 credit.
+•	7+ days late: Full refund of shipping fees.
+•	Lost in Transit: Refund or Reshipment allowed after 10 days of no tracking updates.

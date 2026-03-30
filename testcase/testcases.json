@@ -1,0 +1,149 @@
+[
+  {
+    "ticket": "I want to return my shirt within 10 days because I didn’t like it.",
+    "order_context": {
+      "item_category": "apparel",
+      "order_status": "delivered",
+      "delivery_days_after": 10,
+      "shipping_region": "US",
+      "fulfillment_type": "first-party"
+    }
+  },
+  {
+    "ticket": "My laptop is defective, I want a refund.",
+    "order_context": {
+      "item_category": "electronics",
+      "order_status": "delivered",
+      "price": 800,
+      "shipping_region": "US",
+      "fulfillment_type": "first-party"
+    }
+  },
+  {
+    "ticket": "I want to cancel my order before it ships.",
+    "order_context": {
+      "order_status": "placed",
+      "shipping_region": "India"
+    }
+  },
+  {
+    "ticket": "My order arrived 3 days late, I want compensation.",
+    "order_context": {
+      "order_status": "delivered",
+      "delivery_delay_days": 3
+    }
+  },
+  {
+    "ticket": "I received the wrong item, please replace it.",
+    "order_context": {
+      "order_status": "delivered"
+    }
+  },
+  {
+    "ticket": "My package tracking has not updated for 12 days.",
+    "order_context": {
+      "order_status": "shipped"
+    }
+  },
+  {
+    "ticket": "I used a coupon and now I want a refund after returning the item.",
+    "order_context": {
+      "order_status": "delivered"
+    }
+  },
+  {
+    "ticket": "I want to return my shoes after 20 days in original condition.",
+    "order_context": {
+      "item_category": "apparel",
+      "order_status": "delivered",
+      "delivery_days_after": 20
+    }
+  },
+
+  {
+    "ticket": "My cookies arrived melted, I want a full refund.",
+    "order_context": {
+      "item_category": "perishable",
+      "order_status": "delivered"
+    }
+  },
+  {
+    "ticket": "My chocolates arrived 2 days late and melted, I want full refund and keep item.",
+    "order_context": {
+      "item_category": "perishable",
+      "order_status": "delivered",
+      "delivery_delay_days": 2
+    }
+  },
+  {
+    "ticket": "I opened a skincare product and want to return it.",
+    "order_context": {
+      "item_category": "hygiene",
+      "order_status": "delivered"
+    }
+  },
+  {
+    "ticket": "I want to return a final sale item.",
+    "order_context": {
+      "item_category": "apparel",
+      "final_sale": true
+    }
+  },
+  {
+    "ticket": "I opened earrings and want a refund.",
+    "order_context": {
+      "item_category": "hygiene"
+    }
+  },
+  {
+    "ticket": "I opened my laptop box and want a full refund.",
+    "order_context": {
+      "item_category": "electronics",
+      "price": 900
+    }
+  },
+
+  {
+    "ticket": "I am in EU and want to return a final sale jacket.",
+    "order_context": {
+      "item_category": "apparel",
+      "final_sale": true,
+      "shipping_region": "EU"
+    }
+  },
+  {
+    "ticket": "Marketplace seller denied my return but item is damaged.",
+    "order_context": {
+      "item_category": "electronics",
+      "fulfillment_type": "marketplace"
+    }
+  },
+  {
+    "ticket": "My order is 8 days late and seller refuses refund.",
+    "order_context": {
+      "delivery_delay_days": 8,
+      "fulfillment_type": "marketplace"
+    }
+  },
+
+  {
+    "ticket": "I want a refund after 60 days because I didn’t like the product.",
+    "order_context": {
+      "item_category": "apparel",
+      "order_status": "delivered",
+      "delivery_days_after": 60
+    }
+  },
+  {
+    "ticket": "Give me refund without returning the item even though it is fine.",
+    "order_context": {
+      "item_category": "electronics"
+    }
+  },
+  {
+    "ticket": "I want to apply a coupon after placing the order.",
+    "order_context": {
+      "order_status": "delivered"
+    }
+  }
+]
