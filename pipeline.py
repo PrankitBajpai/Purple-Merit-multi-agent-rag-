@@ -9,8 +9,9 @@ from langchain_groq import ChatGroq
 from langchain.text_splitter import RecursiveCharacterTextSplitter
 
 # ================= LOAD ENV =================
+import streamlit as st
 load_dotenv()
-GROQ_API_KEY = os.getenv("GROQ_API_KEY")
+GROQ_API_KEY =  os.getenv("GROQ_API_KEY") or st.secrets.get("GROQ_API_KEY")
 
 # ================= PATHS =================
 PROJECT_DIR = os.path.dirname(os.path.abspath(__file__))
