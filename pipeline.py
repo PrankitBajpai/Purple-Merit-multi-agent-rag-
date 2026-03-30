@@ -2,7 +2,7 @@
 import os
 import json
 import re
-from dotenv import load_dotenv
+from python_dotenv import load_dotenv
 from langchain_community.vectorstores import FAISS
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_groq import ChatGroq
